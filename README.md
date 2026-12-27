@@ -1,19 +1,21 @@
-# AI email classifier and department router
+# Get every email to the right team
 
-**Platform:** n8n
+## The business problem
 
-Classifies incoming Gmail messages, logs them in Airtable and notifies the relevant department.
+A shared inbox mixes sales, support, HR and finance messages, and someone has to sort them by hand.
 
-![Workflow](screenshot.png)
+## How this helps
 
-## How it works
+Designed to cut manual sorting, send each message to the team that handles it and keep a record of what was sent or failed.
 
-1. A Gmail trigger picks up a new email.
-2. An AI agent (OpenAI chat model, memory and structured output parser) classifies it.
-3. A record is created in Airtable.
-4. A switch routes it to Sales, Customer Service, HR, Finance, Operations or Other.
-5. The record is updated as sent or failed, based on the notification result.
+## What happens
 
-**Tools:** Gmail, OpenAI, Airtable
+1. An email arrives.
+2. AI works out which department it belongs to.
+3. The message is logged and that team is notified.
 
-**Note:** Test version.
+![How it is built](screenshot.png)
+
+**Built with:** n8n
+
+**Status:** Built as a test version.
